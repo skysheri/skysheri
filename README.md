@@ -23,6 +23,8 @@ Building practical developer tools and exploring open-source software. My focus 
 | **SideEffectLens** | Filesystem side-effect comparison in disposable Docker workspaces, with policy checks and interactive HTML reports. | [Source](https://github.com/skysheri/SideEffectLens) · [CI](https://github.com/skysheri/SideEffectLens/actions) |
 | **CodeExpiry** | VS Code extension and CLI that track deadlines for temporary code, with configurable renewal budgets. | [Source](https://github.com/skysheri/CodeExpiry) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=skysheri.codeexpiry-deadline-guard) |
 | **DocValueGuard** | GitHub Action and CLI that detect outdated configuration values in Markdown documentation. | [Source](https://github.com/skysheri/DocValueGuard) · [CI](https://github.com/skysheri/DocValueGuard/actions) |
+| **BreakMap** | Python change-impact analysis with old/new dependency graphs, suggested tests and offline reports. | [Source](https://github.com/skysheri/BreakMap) · [Marketplace](https://github.com/marketplace/actions/breakmap-python-impact-review) |
+| **ContextForge** | Local review-first AI context packs with exact byte limits and hash-verified export. | [Source](https://github.com/skysheri/ContextForge) · [Marketplace](https://github.com/marketplace/actions/contextforge-local-pack-review) |
 
 ## How I build
 
