@@ -25,6 +25,7 @@ Building practical developer tools and exploring open-source software. My focus 
 | **DocValueGuard** | GitHub Action and CLI that detect outdated configuration values in Markdown documentation. | [Source](https://github.com/skysheri/DocValueGuard) · [CI](https://github.com/skysheri/DocValueGuard/actions) |
 | **BreakMap** | Python change-impact analysis with old/new dependency graphs, suggested tests and offline reports. | [Source](https://github.com/skysheri/BreakMap) · [Marketplace](https://github.com/marketplace/actions/breakmap-python-impact-review) |
 | **ContextForge** | Local review-first AI context packs with exact byte limits and hash-verified export. | [Source](https://github.com/skysheri/ContextForge) · [Marketplace](https://github.com/marketplace/actions/contextforge-local-pack-review) |
+| **InstallLens** | Offline installation script review with evidence-linked effect maps and privacy-conscious summaries. | [Source](https://github.com/skysheri/InstallLens) · [CI](https://github.com/skysheri/InstallLens/actions) |
 
 ## How I build
 
