@@ -19,7 +19,7 @@ Building practical developer tools and exploring open-source software. My focus 
 
 | Project | What it does | Explore |
 | :--- | :--- | :--- |
-| **FlowRehearsal** | Simulate n8n retries and duplicate webhooks. See how one $84 order can turn into two charges and test a fix. | [Live demo](https://flowrehearsal.resourcefulbluebell33.chatgpt.site/) · [Source](https://github.com/skysheri/FlowRehearsal) |
+| **FlowRehearsal** | Simulate n8n retries and duplicate webhooks. See how one $84 order can turn into two charges and test a fix. | [Live demo](https://skysheri.github.io/FlowRehearsal/) · [Source](https://github.com/skysheri/FlowRehearsal) |
 | **ShareShield** | Local-first desktop privacy review, text redaction and image metadata cleanup before sharing files. | [Source](https://github.com/skysheri/ShareShield) · [Release](https://github.com/skysheri/ShareShield/releases/tag/v1.0.0) |
 | **SideEffectLens** | Filesystem side-effect comparison in disposable Docker workspaces, with policy checks and interactive HTML reports. | [Source](https://github.com/skysheri/SideEffectLens) · [CI](https://github.com/skysheri/SideEffectLens/actions) |
 | **CodeExpiry** | VS Code extension and CLI that track deadlines for temporary code, with configurable renewal budgets. | [Source](https://github.com/skysheri/CodeExpiry) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=skysheri.codeexpiry-deadline-guard) |
